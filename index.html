@@ -41,44 +41,16 @@ footer{max-width:52rem;margin:0 auto;padding:10px 16px 40px;color:var(--muted);f
 footer a,.card a{color:var(--accent)}
 .logitem{border-bottom:1px solid var(--line);padding:8px 0}
 .logitem b{display:block}
-.hero{display:flex;gap:14px;align-items:center}.hero svg{flex:0 0 110px;height:150px}
+.hero{display:block}
 .tip{display:flex;gap:10px;align-items:flex-start;background:#fff8e6;border:1px solid #f0d58a;border-radius:12px;padding:10px 12px;margin-bottom:14px;font-size:.95rem}
-.tip svg{flex:0 0 44px;height:60px}.tip b{color:#7a5a00}
+.tip b{color:#7a5a00}
 @media print{header,nav,.btn,footer,.noprint{display:none!important}section{display:none!important}section.printme{display:block!important}.card{border:0}}
 </style>
 </head>
 <body>
-<header><div class="hero"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 230" role="img" aria-label="Al Pok, the StormLedger guide">
-<defs>
-<radialGradient id="hd0" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f0c991"/><stop offset=".65" stop-color="#d29d5f"/><stop offset="1" stop-color="#a8733d"/></radialGradient>
-<linearGradient id="gd0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".5" stop-color="#e2b33c"/><stop offset="1" stop-color="#a87b14"/></linearGradient>
-<linearGradient id="lm0" x1="0" x2="1"><stop offset="0" stop-color="#3a4650"/><stop offset=".45" stop-color="#1c252c"/><stop offset="1" stop-color="#0d1317"/></linearGradient>
-</defs>
-<ellipse cx="82" cy="218" rx="46" ry="7" fill="#000" opacity=".18"/>
-<g stroke="url(#lm0)" stroke-width="9" stroke-linecap="round" fill="none">
-<path d="M82 150 L64 212"/><path d="M82 150 L102 212"/>
-<path d="M82 98 L82 152"/>
-<path d="M82 108 L52 128 L36 104"/>
-<path d="M82 108 L112 124 L124 140"/>
-</g>
-<g stroke="#5d6d78" stroke-width="2" stroke-linecap="round" opacity=".7" fill="none">
-<path d="M79 100 L79 150"/><path d="M62 210 L79 152"/></g>
-<path d="M56 212 h18 M94 212 h18" stroke="#0d1317" stroke-width="10" stroke-linecap="round"/>
-<g transform="rotate(-8 132 150)"><rect x="112" y="122" width="40" height="52" rx="4" fill="#8a5a2b"/><rect x="116" y="128" width="32" height="42" rx="2" fill="#fff"/><rect x="124" y="118" width="16" height="8" rx="2" fill="#9aa9b4"/>
-<path d="M120 138h24M120 146h24M120 154h16" stroke="#0b5e7a" stroke-width="2.5" stroke-linecap="round"/><path d="M121 162l4 4 8-9" stroke="#1d6b3a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-<circle cx="36" cy="102" r="6" fill="url(#lm0)"/>
-<path d="M60 84 Q82 116 104 84" stroke="url(#gd0)" stroke-width="3.5" fill="none"/>
-<circle cx="82" cy="111" r="11" fill="url(#gd0)" stroke="#8a6410" stroke-width="1.5"/>
-<text x="82" y="116.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#5a3f05">π</text>
-<circle cx="82" cy="54" r="36" fill="url(#hd0)"/>
-<ellipse cx="70" cy="36" rx="12" ry="6" fill="#fff" opacity=".25"/>
-<g fill="#111a20"><rect x="54" y="45" width="24" height="15" rx="6"/><rect x="86" y="45" width="24" height="15" rx="6"/></g>
-<path d="M78 50 h8" stroke="#111a20" stroke-width="3"/><path d="M54 49 l-6 -2 M110 49 l6 -2" stroke="#111a20" stroke-width="3" stroke-linecap="round"/>
-<path d="M58 49 l7 -1 M90 49 l7 -1" stroke="#9fc3d6" stroke-width="2" stroke-linecap="round"/>
-<path d="M68 72 Q82 82 97 70" stroke="#5a3415" stroke-width="3.2" fill="none" stroke-linecap="round"/>
-</svg><div>
-  <h1>StormLedger FL <span style="font-weight:400;font-size:1rem;color:#e2b33c">with Al Pok</span></h1>
-  <p><b style="color:#fff">"I'm Al Pok. Let's keep your claim on the clock."</b><br>Keep your Florida home insurance claim on track. A free deadline clock based on current Florida law, a hurricane deductible check, a claim log, and request letters. No account. Everything stays on this device.</p>
+<header><div class="hero"><div>
+  <h1>StormLedger FL</h1>
+  <p>Keep your Florida home insurance claim on track. A free deadline clock based on current Florida law, a hurricane deductible check, a claim log, and request letters. No account. Everything stays on this device.</p>
 </div></div></header>
 <nav role="tablist" id="tabs">
   <button role="tab" data-tab="clock" aria-selected="true">Deadline clock</button>
@@ -91,35 +63,7 @@ footer a,.card a{color:var(--accent)}
 <main>
 
 <section id="clock" class="on">
-  <div class="tip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 230" role="img" aria-label="Al Pok, the StormLedger guide">
-<defs>
-<radialGradient id="hdclock" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f0c991"/><stop offset=".65" stop-color="#d29d5f"/><stop offset="1" stop-color="#a8733d"/></radialGradient>
-<linearGradient id="gdclock" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".5" stop-color="#e2b33c"/><stop offset="1" stop-color="#a87b14"/></linearGradient>
-<linearGradient id="lmclock" x1="0" x2="1"><stop offset="0" stop-color="#3a4650"/><stop offset=".45" stop-color="#1c252c"/><stop offset="1" stop-color="#0d1317"/></linearGradient>
-</defs>
-<ellipse cx="82" cy="218" rx="46" ry="7" fill="#000" opacity=".18"/>
-<g stroke="url(#lmclock)" stroke-width="9" stroke-linecap="round" fill="none">
-<path d="M82 150 L64 212"/><path d="M82 150 L102 212"/>
-<path d="M82 98 L82 152"/>
-<path d="M82 108 L52 128 L36 104"/>
-<path d="M82 108 L112 124 L124 140"/>
-</g>
-<g stroke="#5d6d78" stroke-width="2" stroke-linecap="round" opacity=".7" fill="none">
-<path d="M79 100 L79 150"/><path d="M62 210 L79 152"/></g>
-<path d="M56 212 h18 M94 212 h18" stroke="#0d1317" stroke-width="10" stroke-linecap="round"/>
-<g transform="rotate(-8 132 150)"><rect x="112" y="122" width="40" height="52" rx="4" fill="#8a5a2b"/><rect x="116" y="128" width="32" height="42" rx="2" fill="#fff"/><rect x="124" y="118" width="16" height="8" rx="2" fill="#9aa9b4"/>
-<path d="M120 138h24M120 146h24M120 154h16" stroke="#0b5e7a" stroke-width="2.5" stroke-linecap="round"/><path d="M121 162l4 4 8-9" stroke="#1d6b3a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-<circle cx="36" cy="102" r="6" fill="url(#lmclock)"/>
-<path d="M60 84 Q82 116 104 84" stroke="url(#gdclock)" stroke-width="3.5" fill="none"/>
-<circle cx="82" cy="111" r="11" fill="url(#gdclock)" stroke="#8a6410" stroke-width="1.5"/>
-<text x="82" y="116.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#5a3f05">π</text>
-<circle cx="82" cy="54" r="36" fill="url(#hdclock)"/>
-<ellipse cx="70" cy="36" rx="12" ry="6" fill="#fff" opacity=".25"/>
-<g fill="#111a20"><rect x="54" y="45" width="24" height="15" rx="6"/><rect x="86" y="45" width="24" height="15" rx="6"/></g>
-<path d="M78 50 h8" stroke="#111a20" stroke-width="3"/><path d="M54 49 l-6 -2 M110 49 l6 -2" stroke="#111a20" stroke-width="3" stroke-linecap="round"/>
-<path d="M58 49 l7 -1 M90 49 l7 -1" stroke="#9fc3d6" stroke-width="2" stroke-linecap="round"/>
-<path d="M68 72 Q82 82 97 70" stroke="#5a3415" stroke-width="3.2" fill="none" stroke-linecap="round"/>
-</svg><div><b>Al Pok says:</b> Write down the day the damage happened first. Every Florida claim clock starts from that date.</div></div>
+  <div class="tip"><div><b>Tip:</b> Write down the day the damage happened first. Every Florida claim clock starts from that date.</div></div>
   <div class="card">
     <h2>Your claim dates</h2>
     <p class="hint">Enter what you know. Leave the rest blank. Dates save automatically on this device.</p>
@@ -146,35 +90,7 @@ footer a,.card a{color:var(--accent)}
 </section>
 
 <section id="deduct">
-  <div class="tip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 230" role="img" aria-label="Al Pok, the StormLedger guide">
-<defs>
-<radialGradient id="hddeduct" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f0c991"/><stop offset=".65" stop-color="#d29d5f"/><stop offset="1" stop-color="#a8733d"/></radialGradient>
-<linearGradient id="gddeduct" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".5" stop-color="#e2b33c"/><stop offset="1" stop-color="#a87b14"/></linearGradient>
-<linearGradient id="lmdeduct" x1="0" x2="1"><stop offset="0" stop-color="#3a4650"/><stop offset=".45" stop-color="#1c252c"/><stop offset="1" stop-color="#0d1317"/></linearGradient>
-</defs>
-<ellipse cx="82" cy="218" rx="46" ry="7" fill="#000" opacity=".18"/>
-<g stroke="url(#lmdeduct)" stroke-width="9" stroke-linecap="round" fill="none">
-<path d="M82 150 L64 212"/><path d="M82 150 L102 212"/>
-<path d="M82 98 L82 152"/>
-<path d="M82 108 L52 128 L36 104"/>
-<path d="M82 108 L112 124 L124 140"/>
-</g>
-<g stroke="#5d6d78" stroke-width="2" stroke-linecap="round" opacity=".7" fill="none">
-<path d="M79 100 L79 150"/><path d="M62 210 L79 152"/></g>
-<path d="M56 212 h18 M94 212 h18" stroke="#0d1317" stroke-width="10" stroke-linecap="round"/>
-<g transform="rotate(-8 132 150)"><rect x="112" y="122" width="40" height="52" rx="4" fill="#8a5a2b"/><rect x="116" y="128" width="32" height="42" rx="2" fill="#fff"/><rect x="124" y="118" width="16" height="8" rx="2" fill="#9aa9b4"/>
-<path d="M120 138h24M120 146h24M120 154h16" stroke="#0b5e7a" stroke-width="2.5" stroke-linecap="round"/><path d="M121 162l4 4 8-9" stroke="#1d6b3a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-<circle cx="36" cy="102" r="6" fill="url(#lmdeduct)"/>
-<path d="M60 84 Q82 116 104 84" stroke="url(#gddeduct)" stroke-width="3.5" fill="none"/>
-<circle cx="82" cy="111" r="11" fill="url(#gddeduct)" stroke="#8a6410" stroke-width="1.5"/>
-<text x="82" y="116.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#5a3f05">π</text>
-<circle cx="82" cy="54" r="36" fill="url(#hddeduct)"/>
-<ellipse cx="70" cy="36" rx="12" ry="6" fill="#fff" opacity=".25"/>
-<g fill="#111a20"><rect x="54" y="45" width="24" height="15" rx="6"/><rect x="86" y="45" width="24" height="15" rx="6"/></g>
-<path d="M78 50 h8" stroke="#111a20" stroke-width="3"/><path d="M54 49 l-6 -2 M110 49 l6 -2" stroke="#111a20" stroke-width="3" stroke-linecap="round"/>
-<path d="M58 49 l7 -1 M90 49 l7 -1" stroke="#9fc3d6" stroke-width="2" stroke-linecap="round"/>
-<path d="M68 72 Q82 82 97 70" stroke="#5a3415" stroke-width="3.2" fill="none" stroke-linecap="round"/>
-</svg><div><b>Al Pok says:</b> Most no-pay closures after Milton were under the deductible. Check the math before you wait on a check.</div></div>
+  <div class="tip"><div><b>Tip:</b> Most no-pay closures after Milton were under the deductible. Check the math before you wait on a check.</div></div>
   <div class="card">
     <h2>Will my hurricane claim clear the deductible?</h2>
     <p class="hint">Florida insurers must offer hurricane deductibles of $500, 2%, 5% and 10% of the dwelling limit (some exceptions for high-value homes). The hurricane deductible applies once per calendar year across hurricanes with the same insurer.</p>
@@ -197,35 +113,7 @@ footer a,.card a{color:var(--accent)}
 </section>
 
 <section id="log">
-  <div class="tip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 230" role="img" aria-label="Al Pok, the StormLedger guide">
-<defs>
-<radialGradient id="hdlog" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f0c991"/><stop offset=".65" stop-color="#d29d5f"/><stop offset="1" stop-color="#a8733d"/></radialGradient>
-<linearGradient id="gdlog" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".5" stop-color="#e2b33c"/><stop offset="1" stop-color="#a87b14"/></linearGradient>
-<linearGradient id="lmlog" x1="0" x2="1"><stop offset="0" stop-color="#3a4650"/><stop offset=".45" stop-color="#1c252c"/><stop offset="1" stop-color="#0d1317"/></linearGradient>
-</defs>
-<ellipse cx="82" cy="218" rx="46" ry="7" fill="#000" opacity=".18"/>
-<g stroke="url(#lmlog)" stroke-width="9" stroke-linecap="round" fill="none">
-<path d="M82 150 L64 212"/><path d="M82 150 L102 212"/>
-<path d="M82 98 L82 152"/>
-<path d="M82 108 L52 128 L36 104"/>
-<path d="M82 108 L112 124 L124 140"/>
-</g>
-<g stroke="#5d6d78" stroke-width="2" stroke-linecap="round" opacity=".7" fill="none">
-<path d="M79 100 L79 150"/><path d="M62 210 L79 152"/></g>
-<path d="M56 212 h18 M94 212 h18" stroke="#0d1317" stroke-width="10" stroke-linecap="round"/>
-<g transform="rotate(-8 132 150)"><rect x="112" y="122" width="40" height="52" rx="4" fill="#8a5a2b"/><rect x="116" y="128" width="32" height="42" rx="2" fill="#fff"/><rect x="124" y="118" width="16" height="8" rx="2" fill="#9aa9b4"/>
-<path d="M120 138h24M120 146h24M120 154h16" stroke="#0b5e7a" stroke-width="2.5" stroke-linecap="round"/><path d="M121 162l4 4 8-9" stroke="#1d6b3a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-<circle cx="36" cy="102" r="6" fill="url(#lmlog)"/>
-<path d="M60 84 Q82 116 104 84" stroke="url(#gdlog)" stroke-width="3.5" fill="none"/>
-<circle cx="82" cy="111" r="11" fill="url(#gdlog)" stroke="#8a6410" stroke-width="1.5"/>
-<text x="82" y="116.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#5a3f05">π</text>
-<circle cx="82" cy="54" r="36" fill="url(#hdlog)"/>
-<ellipse cx="70" cy="36" rx="12" ry="6" fill="#fff" opacity=".25"/>
-<g fill="#111a20"><rect x="54" y="45" width="24" height="15" rx="6"/><rect x="86" y="45" width="24" height="15" rx="6"/></g>
-<path d="M78 50 h8" stroke="#111a20" stroke-width="3"/><path d="M54 49 l-6 -2 M110 49 l6 -2" stroke="#111a20" stroke-width="3" stroke-linecap="round"/>
-<path d="M58 49 l7 -1 M90 49 l7 -1" stroke="#9fc3d6" stroke-width="2" stroke-linecap="round"/>
-<path d="M68 72 Q82 82 97 70" stroke="#5a3415" stroke-width="3.2" fill="none" stroke-linecap="round"/>
-</svg><div><b>Al Pok says:</b> If it isn't written down, it didn't happen. Log every call the same day, with the adjuster's license number.</div></div>
+  <div class="tip"><div><b>Tip:</b> If it isn't written down, it didn't happen. Log every call the same day, with the adjuster's license number.</div></div>
   <div class="card noprint">
     <h2>Claim log</h2>
     <p class="hint">Write down every call, email, letter and visit the same day it happens. Florida law requires the insurer's adjuster to give you their name and state license number, and every later message about the claim must include the name and license number of the adjuster sending it.</p>
@@ -248,35 +136,7 @@ footer a,.card a{color:var(--accent)}
 </section>
 
 <section id="letters">
-  <div class="tip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 230" role="img" aria-label="Al Pok, the StormLedger guide">
-<defs>
-<radialGradient id="hdletters" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f0c991"/><stop offset=".65" stop-color="#d29d5f"/><stop offset="1" stop-color="#a8733d"/></radialGradient>
-<linearGradient id="gdletters" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".5" stop-color="#e2b33c"/><stop offset="1" stop-color="#a87b14"/></linearGradient>
-<linearGradient id="lmletters" x1="0" x2="1"><stop offset="0" stop-color="#3a4650"/><stop offset=".45" stop-color="#1c252c"/><stop offset="1" stop-color="#0d1317"/></linearGradient>
-</defs>
-<ellipse cx="82" cy="218" rx="46" ry="7" fill="#000" opacity=".18"/>
-<g stroke="url(#lmletters)" stroke-width="9" stroke-linecap="round" fill="none">
-<path d="M82 150 L64 212"/><path d="M82 150 L102 212"/>
-<path d="M82 98 L82 152"/>
-<path d="M82 108 L52 128 L36 104"/>
-<path d="M82 108 L112 124 L124 140"/>
-</g>
-<g stroke="#5d6d78" stroke-width="2" stroke-linecap="round" opacity=".7" fill="none">
-<path d="M79 100 L79 150"/><path d="M62 210 L79 152"/></g>
-<path d="M56 212 h18 M94 212 h18" stroke="#0d1317" stroke-width="10" stroke-linecap="round"/>
-<g transform="rotate(-8 132 150)"><rect x="112" y="122" width="40" height="52" rx="4" fill="#8a5a2b"/><rect x="116" y="128" width="32" height="42" rx="2" fill="#fff"/><rect x="124" y="118" width="16" height="8" rx="2" fill="#9aa9b4"/>
-<path d="M120 138h24M120 146h24M120 154h16" stroke="#0b5e7a" stroke-width="2.5" stroke-linecap="round"/><path d="M121 162l4 4 8-9" stroke="#1d6b3a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-<circle cx="36" cy="102" r="6" fill="url(#lmletters)"/>
-<path d="M60 84 Q82 116 104 84" stroke="url(#gdletters)" stroke-width="3.5" fill="none"/>
-<circle cx="82" cy="111" r="11" fill="url(#gdletters)" stroke="#8a6410" stroke-width="1.5"/>
-<text x="82" y="116.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#5a3f05">π</text>
-<circle cx="82" cy="54" r="36" fill="url(#hdletters)"/>
-<ellipse cx="70" cy="36" rx="12" ry="6" fill="#fff" opacity=".25"/>
-<g fill="#111a20"><rect x="54" y="45" width="24" height="15" rx="6"/><rect x="86" y="45" width="24" height="15" rx="6"/></g>
-<path d="M78 50 h8" stroke="#111a20" stroke-width="3"/><path d="M54 49 l-6 -2 M110 49 l6 -2" stroke="#111a20" stroke-width="3" stroke-linecap="round"/>
-<path d="M58 49 l7 -1 M90 49 l7 -1" stroke="#9fc3d6" stroke-width="2" stroke-linecap="round"/>
-<path d="M68 72 Q82 82 97 70" stroke="#5a3415" stroke-width="3.2" fill="none" stroke-linecap="round"/>
-</svg><div><b>Al Pok says:</b> Ask in writing. A letter with the statute in it is hard to ignore.</div></div>
+  <div class="tip"><div><b>Tip:</b> Ask in writing. A letter with the statute in it is hard to ignore.</div></div>
   <div class="card noprint">
     <h2>Request letters</h2>
     <p class="hint">Fill in your details once. Pick a letter. Copy it into an email or print it. Send in writing and keep a copy.</p>
@@ -310,35 +170,7 @@ footer a,.card a{color:var(--accent)}
 </section>
 
 <section id="help">
-  <div class="tip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 230" role="img" aria-label="Al Pok, the StormLedger guide">
-<defs>
-<radialGradient id="hdhelp" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f0c991"/><stop offset=".65" stop-color="#d29d5f"/><stop offset="1" stop-color="#a8733d"/></radialGradient>
-<linearGradient id="gdhelp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".5" stop-color="#e2b33c"/><stop offset="1" stop-color="#a87b14"/></linearGradient>
-<linearGradient id="lmhelp" x1="0" x2="1"><stop offset="0" stop-color="#3a4650"/><stop offset=".45" stop-color="#1c252c"/><stop offset="1" stop-color="#0d1317"/></linearGradient>
-</defs>
-<ellipse cx="82" cy="218" rx="46" ry="7" fill="#000" opacity=".18"/>
-<g stroke="url(#lmhelp)" stroke-width="9" stroke-linecap="round" fill="none">
-<path d="M82 150 L64 212"/><path d="M82 150 L102 212"/>
-<path d="M82 98 L82 152"/>
-<path d="M82 108 L52 128 L36 104"/>
-<path d="M82 108 L112 124 L124 140"/>
-</g>
-<g stroke="#5d6d78" stroke-width="2" stroke-linecap="round" opacity=".7" fill="none">
-<path d="M79 100 L79 150"/><path d="M62 210 L79 152"/></g>
-<path d="M56 212 h18 M94 212 h18" stroke="#0d1317" stroke-width="10" stroke-linecap="round"/>
-<g transform="rotate(-8 132 150)"><rect x="112" y="122" width="40" height="52" rx="4" fill="#8a5a2b"/><rect x="116" y="128" width="32" height="42" rx="2" fill="#fff"/><rect x="124" y="118" width="16" height="8" rx="2" fill="#9aa9b4"/>
-<path d="M120 138h24M120 146h24M120 154h16" stroke="#0b5e7a" stroke-width="2.5" stroke-linecap="round"/><path d="M121 162l4 4 8-9" stroke="#1d6b3a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-<circle cx="36" cy="102" r="6" fill="url(#lmhelp)"/>
-<path d="M60 84 Q82 116 104 84" stroke="url(#gdhelp)" stroke-width="3.5" fill="none"/>
-<circle cx="82" cy="111" r="11" fill="url(#gdhelp)" stroke="#8a6410" stroke-width="1.5"/>
-<text x="82" y="116.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#5a3f05">π</text>
-<circle cx="82" cy="54" r="36" fill="url(#hdhelp)"/>
-<ellipse cx="70" cy="36" rx="12" ry="6" fill="#fff" opacity=".25"/>
-<g fill="#111a20"><rect x="54" y="45" width="24" height="15" rx="6"/><rect x="86" y="45" width="24" height="15" rx="6"/></g>
-<path d="M78 50 h8" stroke="#111a20" stroke-width="3"/><path d="M54 49 l-6 -2 M110 49 l6 -2" stroke="#111a20" stroke-width="3" stroke-linecap="round"/>
-<path d="M58 49 l7 -1 M90 49 l7 -1" stroke="#9fc3d6" stroke-width="2" stroke-linecap="round"/>
-<path d="M68 72 Q82 82 97 70" stroke="#5a3415" stroke-width="3.2" fill="none" stroke-linecap="round"/>
-</svg><div><b>Al Pok says:</b> The state helps for free. Call DFS before you sign anything with anybody.</div></div>
+  <div class="tip"><div><b>Tip:</b> The state helps for free. Call DFS before you sign anything with anybody.</div></div>
   <div class="card">
     <h2>Free official help (call these before you pay anyone)</h2>
     <table>
@@ -358,35 +190,7 @@ footer a,.card a{color:var(--accent)}
 </section>
 
 <section id="binder">
-  <div class="tip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 230" role="img" aria-label="Al Pok, the StormLedger guide">
-<defs>
-<radialGradient id="hdbinder" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f0c991"/><stop offset=".65" stop-color="#d29d5f"/><stop offset="1" stop-color="#a8733d"/></radialGradient>
-<linearGradient id="gdbinder" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".5" stop-color="#e2b33c"/><stop offset="1" stop-color="#a87b14"/></linearGradient>
-<linearGradient id="lmbinder" x1="0" x2="1"><stop offset="0" stop-color="#3a4650"/><stop offset=".45" stop-color="#1c252c"/><stop offset="1" stop-color="#0d1317"/></linearGradient>
-</defs>
-<ellipse cx="82" cy="218" rx="46" ry="7" fill="#000" opacity=".18"/>
-<g stroke="url(#lmbinder)" stroke-width="9" stroke-linecap="round" fill="none">
-<path d="M82 150 L64 212"/><path d="M82 150 L102 212"/>
-<path d="M82 98 L82 152"/>
-<path d="M82 108 L52 128 L36 104"/>
-<path d="M82 108 L112 124 L124 140"/>
-</g>
-<g stroke="#5d6d78" stroke-width="2" stroke-linecap="round" opacity=".7" fill="none">
-<path d="M79 100 L79 150"/><path d="M62 210 L79 152"/></g>
-<path d="M56 212 h18 M94 212 h18" stroke="#0d1317" stroke-width="10" stroke-linecap="round"/>
-<g transform="rotate(-8 132 150)"><rect x="112" y="122" width="40" height="52" rx="4" fill="#8a5a2b"/><rect x="116" y="128" width="32" height="42" rx="2" fill="#fff"/><rect x="124" y="118" width="16" height="8" rx="2" fill="#9aa9b4"/>
-<path d="M120 138h24M120 146h24M120 154h16" stroke="#0b5e7a" stroke-width="2.5" stroke-linecap="round"/><path d="M121 162l4 4 8-9" stroke="#1d6b3a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-<circle cx="36" cy="102" r="6" fill="url(#lmbinder)"/>
-<path d="M60 84 Q82 116 104 84" stroke="url(#gdbinder)" stroke-width="3.5" fill="none"/>
-<circle cx="82" cy="111" r="11" fill="url(#gdbinder)" stroke="#8a6410" stroke-width="1.5"/>
-<text x="82" y="116.5" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#5a3f05">π</text>
-<circle cx="82" cy="54" r="36" fill="url(#hdbinder)"/>
-<ellipse cx="70" cy="36" rx="12" ry="6" fill="#fff" opacity=".25"/>
-<g fill="#111a20"><rect x="54" y="45" width="24" height="15" rx="6"/><rect x="86" y="45" width="24" height="15" rx="6"/></g>
-<path d="M78 50 h8" stroke="#111a20" stroke-width="3"/><path d="M54 49 l-6 -2 M110 49 l6 -2" stroke="#111a20" stroke-width="3" stroke-linecap="round"/>
-<path d="M58 49 l7 -1 M90 49 l7 -1" stroke="#9fc3d6" stroke-width="2" stroke-linecap="round"/>
-<path d="M68 72 Q82 82 97 70" stroke="#5a3415" stroke-width="3.2" fill="none" stroke-linecap="round"/>
-</svg><div><b>Al Pok says:</b> Paper doesn't run out of battery after a storm. Keep one binder for the whole claim.</div></div>
+  <div class="tip"><div><b>Tip:</b> Paper doesn't run out of battery after a storm. Keep one binder for the whole claim.</div></div>
   <div class="card">
     <h2>StormLedger Claim Binder — $12</h2>
     <p>A printable binder that turns a messy claim into one organized file you hand to the adjuster, a mediator or a lawyer.</p>
@@ -408,7 +212,6 @@ footer a,.card a{color:var(--accent)}
 <div id="toast" hidden role="status" style="position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#14202b;color:#fff;padding:10px 16px;border-radius:8px;z-index:9;max-width:90vw"></div>
 <footer>
   <p><b>Self-help information, not legal advice or claim representation.</b> StormLedger FL is a publication and organizer you use yourself. It does not prepare, file or negotiate any claim for you, and it is not a public adjuster or law firm. Laws change. Check the cited statute at <a href="https://www.flsenate.gov/Laws/Statutes" target="_blank" rel="noopener">flsenate.gov</a> before you rely on a date. Statutes last checked: November 30, 2026 (2025 Florida Statutes).</p>
-  <p>Al Pok is an original character of Brite-N-Dim LLC, Pensacola, Florida.</p>
   <p>Privacy: nothing you type leaves this device. There are no accounts, trackers or servers.</p>
 </footer>
 
