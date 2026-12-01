@@ -362,7 +362,7 @@ if(typeof module!=='undefined') module.exports=SL;
 
   $('offerCopy').addEventListener('click',function(){var t=$('offerText').value;if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){say('Copied.');},function(){$('offerText').select();say('Text selected — copy it.');});}});
   // Checkout link (set once the Payhip product exists)
-  var BUY_URL='';
+  var BUY_URL='https://payhip.com/b/Ki314';
   if(BUY_URL){$('buyLink').href=BUY_URL;$('buyLink').removeAttribute('aria-disabled');$('buyNote').textContent='Instant PDF download. Secure checkout by Payhip.';}
   else $('buyLink').addEventListener('click',function(e){e.preventDefault();});
 })();
